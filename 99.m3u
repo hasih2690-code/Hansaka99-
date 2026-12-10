@@ -220,7 +220,13 @@ http://wirefire.ddns.net:80/live/wslbmubx/fGtMBR8T/285412.m3u
 http://wirefire.ddns.net:80/live/wslbmubx/fGtMBR8T/53882.m3u
 
 #EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIAN/MNPLUSHD.png" group-title="English Entertainment",MN+ HD
-http://matrix8ktrex.xyz:80/63C6C70A5235/D20EB1CBC9AF/34699
+
+#EXTINF:-1 tvg-id="477" tvg-name="MN+ HD" group-title="English Entertainment" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/MNPLUS.png",MN+ HD
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796096384~exp=1796182784~acl=/*~hmac=daf2a16e90941ef943d0b4fe8a1a9c287910e79fe6c25cd5dce93285952ad546
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=40f019b86241d23ef075633fd7f1e927:058dec845bd340178a388edd104a015e
+https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd?__hdnea__=st=1796096384~exp=1796182784~acl=/*~hmac=daf2a16e90941ef943d0b4fe8a1a9c287910e79fe6c25cd5dce93285952ad546
+
 #EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIAN/Colors_Infinityhd.png" group-title="English Entertainment", Colors Infinity HD
 http://tv.cloudcdn.me:80/live.ts?channelId=157&uid=7133&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1 tvg-logo="https://logo.m3uassets.com/amc.png" group-title="English Entertainment", AMC
