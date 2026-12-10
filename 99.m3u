@@ -402,7 +402,7 @@ https://tvsen5.aynaott.com/discoveryfamily/tracks-v1a1/mono.ts.m3u8
 https://stream8.cinerama.uz/1448/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="VN - NHK WORLD HD" tvg-logo="https://go4.pw/ASIA/VIETNAM/NHK_WORLD.png" group-title="World Entertainment",NHK World Japan 
-http://matrix8ktrex.xyz:80/63C6C70A5235/D20EB1CBC9AF/427225
+
 
 #EXTINF:-1 group-title="World Entertainment", AsianCrush
 https://linear-900.frequency.stream/dist/cineverse/900/hls/master/playlist_384x216.m3u8
@@ -440,6 +440,13 @@ https://api.viulk.xyz/api/m3u/Ch071.mpd|User-Agent=viu
 
 #EXTINF:-1 group-title="Movies", Sony Movies
 https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
+
+#EXTINF:-1 tvg-id="1401" tvg-name="Romedy Now" group-title="Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Romedy_Now_HD.png",Romedy Now
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796096384~exp=1796182784~acl=/*~hmac=daf2a16e90941ef943d0b4fe8a1a9c287910e79fe6c25cd5dce93285952ad546
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=40f019b86241d23ef075633fd7f1e927:058dec845bd340178a388edd104a015e
+https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd?__hdnea__=st=1796096384~exp=1796182784~acl=/*~hmac=daf2a16e90941ef943d0b4fe8a1a9c287910e79fe6c25cd5dce93285952ad546
+
 
 #EXTINF:-1 tvg-id="151" tvg-name="Movies Now HD" group-title="Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Movies_Now_HD.png",Movies Now HD
 #EXTVLCOPT:http-cookie=__hdnea__=st=1796096384~exp=1796182784~acl=/*~hmac=daf2a16e90941ef943d0b4fe8a1a9c287910e79fe6c25cd5dce93285952ad546
