@@ -528,3 +528,6 @@ https://premiumplug.fun/tee/playlist.php/0-9-zeecinemahd.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://api.viulk.xyz/api/api/license?id=9&expires=1758866881|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36|R{SSM}|R
 #KODIPROP:mimetype=application/dash+xml
 https://api.viulk.xyz/api/m3u/Ch009.mpd|User-Agent=viu
+
+#EXTINF:-1 group-title="", Pravee Ott 
+https://str001.peotv.lk/ndrm/live/parliment/stream_0/index.m3u8
