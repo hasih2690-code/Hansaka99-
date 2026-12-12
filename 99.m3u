@@ -531,3 +531,6 @@ https://api.viulk.xyz/api/m3u/Ch009.mpd|User-Agent=viu
 
 #EXTINF:-1 group-title="", Pravee Ott 
 https://str001.peotv.lk/ndrm/live/parliment/stream_0/index.m3u8
+
+#EXTINF:-1 group-title="", Test
+https://play.comcities.net/n/klxorSoXeFbNGuQ1wnMp7w/1797060821/live/VasanthamTV/main_stream.m3u8?session=e142e9ae-429d-4c2b-a164-21f25f81ef6d
