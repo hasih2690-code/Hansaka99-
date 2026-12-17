@@ -542,6 +542,9 @@ https://str001.peotv.lk/ndrm/live/parliment/stream_0/index.m3u8
 #KODIPROP:mimetype=application/dash+xml
 https://api.viulk.xyz/api/m3u/Ch062.mpd|User-Agent=viu
 
+#EXTINF:-1 tvg-id="" tvg-name="Star Sports 1 FHD" tvg-logo="http://217.20.112.199:80/images/GlShcJ3KGD64WoGR16NbbQONPinKOrC-WFDyXnUI2pf2kYiB1Sj33YuQuDk4NP-J-3-R7Gm5PU_3XJSayMnG8S69KbLJqWYKa60fr_0vFVU.jpg" tvg-country="Unknown" group-title="" tvg-flag="",Star Sports 1 FHD
+http://livetvpremium.com:80/live/cheemaa777/cheemaa666/18875.ts
 
-#EXTINF:-1 group-title="", Test
+
+#EXTINF:-1 group-title="", This Link Works Only for the Premium App
 https://play.comcities.net/n/klxorSoXeFbNGuQ1wnMp7w/1797060821/live/VasanthamTV/main_stream.m3u8?session=e142e9ae-429d-4c2b-a164-21f25f81ef6d
