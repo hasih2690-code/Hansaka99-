@@ -42,6 +42,13 @@ https://str001.peotv.lk/ndrm/live/verbum/stream_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://media.licdn.com/dms/image/v2/D4D0BAQGEKjPz8yC2sw/company-logo_200_200/B4DZeq0M6.GkAI-/0/1750917503536?e=2147483647&v=beta&t=WNf6tbP4xOdE6M95Xiux55oYLao80xlyVkvBbYcDFjc" group-title="Local Variety", Talent TV
 https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/1_2/index.m3u8?tkn=1857632686
 
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://www.google.com/search?q=Ahasa+tv+png&oq=Ahasa+tv+png&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDMxMjhqMGo3qAIUsAIB8QXCi1dJjgdHDA&client=ms-android-samsung-ss&sourceid=chrome-mobile&source=chrome.ob&ie=UTF-8#sv=CAMScxoyKhBlLUFOUlllY1Y4Wm9qNldNMg5BTlJZZWNWOFpvajZXTToONUhjSWUyZlJiYkxuYk0gBCoxChtfVU5rc2E0dUtDN2lwaHZjUDhPdTV3QWNfNDESEGUtQU5SWWVjVjhab2o2V00YADABSgQIARACUAEYByC2r4GkBkoIEAIYASACKAE" tvg-name="Ahasa TV" group-title="Local Variety",Ahasa TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a046d2bb0eed494422e6b92718084477:9718d126fe322df35720db192ed2e195
+https://str001.peotv.lk/peojit/live/ahasa-tv-dash/manifest.mpd
+
 #EXTINF:-1 tvg-id="21" tvg-name="Rangiri Sri Lanka" tvg-logo="https://api3.viu.lk/api/client/v1/global/images/22844?accessKey=WkVjNWNscFhORDBLCg==" group-title="Local Variety",Rangiri Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
