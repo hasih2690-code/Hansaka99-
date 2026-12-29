@@ -282,6 +282,10 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/541/index
 #EXTINF:0 group-title="Kids" tvg-id="810" tvg-logo="http://epg.one/img2/810.png" tvg-rec="7",Gulli Girl
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/109/index.m3u8
 
+#EXTINF:-1 tvg-id="8788" tvg-name="SKY KIDS HD" tvg-logo="https://streamunlimitedportal.gojo45749.workers.dev?portal=http%3A%2F%2Ftv.fusion4k.cc%2Fstalker_portal&mac=00%3A1A%3A79%3A00%3AE3%3A24&logo=8788.jpeg" group-title="Kids" SKY KIDS HD
+https://streamunlimitedportal.gojo45749.workers.dev?portal=http%3A%2F%2Ftv.fusion4k.cc%2Fstalker_portal&mac=00%3A1A%3A79%3A00%3AE3%3A24&id=8790
+
+
 #EXTINF:0 group-title="Kids" tvg-id="2375" tvg-logo="http://epg.one/img2/2375.png" tvg-rec="3",Disney XD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA/1082/index.m3u8
 #EXTINF:-1 tvg-id="53" tvg-name="Moonbug" tvg-logo="https://api3.viu.lk/api/client/v1/global/images/102016?accessKey=WkVjNWNscFhORDBLCg==" catchup="shift" catchup-days="3" catchup-source="https://api.viulk.xyz/api/m3u/Ch053.mpd?begin=${start}&end=${end}" group-title="Kids",Moonbug
