@@ -327,12 +327,7 @@ https://api.viulk.xyz/api/m3u/Ch122.mpd|User-Agent=viu
 https://api.viulk.xyz/api/m3u/Ch120.mpd|User-Agent=viu
 
 #EXTINF:-1 tvg-id="130" tvg-name="Star Sports 2 HD" tvg-logo="https://api3.viu.lk/api/client/v1/global/images/880863?accessKey=WkVjNWNscFhORDBLCg==" group-title="Sports",STAR SPORTS 2 HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://api.viulk.xyz/api/api/license?id=130&expires=1758866881|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36|R{SSM}|R
-#KODIPROP:mimetype=application/dash+xml
-https://api.viulk.xyz/api/m3u/Ch218.mpd|User-Agent=viu
+https://streamunlimitedportal.gojo45749.workers.dev?portal=http%3A%2F%2Ftv.fusion4k.cc%2Fstalker_portal&mac=00%3A1A%3A79%3A00%3AE3%3A24&id=781
 
 #EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIAN/STAR SPORTS 3.png" group-title="Sports", STAR SPORTS 3 
 http://livetvpremium.com:80/live/cheemaa777/cheemaa666/182.ts
